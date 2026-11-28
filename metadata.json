@@ -1,0 +1,6 @@
+{
+  "name": "HisabSnap 3.0",
+  "description": "AI Store Manager and Shop OS for Indian Kirana & Small Shops — Photo + Voice Hisaab, Shelf Scanner, Calendar, Bazaar Map, Staff Chutti, and AI Customer Care.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
